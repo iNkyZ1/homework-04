@@ -2,10 +2,10 @@
   "name": "task2",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "task1.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node src/index.ts"
+    "start": "ts-node src/task1.ts"
   },
   "keywords": [],
   "author": "",
